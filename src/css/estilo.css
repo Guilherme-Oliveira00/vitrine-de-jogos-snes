@@ -1,0 +1,127 @@
+body{
+    background-color: #1a1a2e;
+    color: #eaeaea;
+    font-family: 'Roboto Mono', monospace;
+    padding: 40px 20px;
+}
+
+header{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1{
+    color: #f72585;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    font-family: 'Press Start 2P', cursive;
+    line-height: 1.4;
+    text-shadow: 4px 4px 0px #0f3460;
+}
+
+header p{
+    color: #a5a5b0;
+    font-size: 1.2rem;
+}
+
+.vitrine-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card-jogo{
+    background-color: #16213e;
+    border: 2px solid #0f3460;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card-jogo:hover{
+    transform: translateY(-10px);
+    border-color: #e94560;
+    box-shadow: 0 8px 16px rgba(233, 69, 96, 0.3);
+
+}
+
+.imagem-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Força o quadrado perfeito (800x800 proporcional) */
+    max-width: 800px;    /* Limite máximo solicitado */
+    margin: 0 auto 20px;
+    overflow: hidden;
+    background-color: #000; /* Fundo preto para as bordas (letterboxing) */
+    border: 4px solid #0f3460;
+    border-radius: 8px;
+}
+
+.imagem-container img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Centraliza perfeitamente */
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Garante que a imagem apareça toda sem cortes */
+    transition: opacity 0.5s ease-in-out;
+}
+
+.img-gameplay { opacity: 0; z-index: 1; }
+.img-capa { opacity: 1; z-index: 2; }
+
+.card-jogo:hover .img-capa { opacity: 0; }
+.card-jogo:hover .img-gameplay { opacity: 1; }
+
+.card-jogo h2{
+    font-size: 1.4rem;
+    color: #e94560;
+    margin-bottom: 12px;
+}
+
+.card-jogo p{
+    font-size: 0.95rem;
+    color: #d1d1d6;
+}
+
+
+
+footer {
+    text-align: center;
+    margin-top: 60px; /* Dá um espaço de respiro entre os cards e o final da página */
+    padding-top: 30px;
+    border-top: 2px dashed #0f3460; /* Uma linha tracejada para combinar com o estilo pixel/retro */
+    color: #a5a5b0;
+}
+
+footer p {
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.redes-sociais {
+    display: flex; /* Coloca os links lado a lado */
+    justify-content: center; /* Centraliza os links na tela */
+    gap: 20px; /* Dá um espaço entre o GitHub e o LinkedIn */
+    margin-bottom: 20px;
+}
+
+.redes-sociais a {
+    color: #e94560; /* Cor base do link */
+    text-decoration: none; /* Tira aquele sublinhado feio padrão da internet */
+    font-weight: bold;
+    font-family: 'Press Start 2P', cursive; /* Aplica a fonte de joguinho nos links também (opcional) */
+    font-size: 0.8rem;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Efeito de brilho quando passa o mouse no link */
+.redes-sociais a:hover {
+    color: #f72585; /* Fica rosa neon */
+    text-shadow: 0 0 10px #f72585; /* Cria um brilho ao redor das letras */
+}

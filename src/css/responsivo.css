@@ -1,0 +1,28 @@
+@media (max-width: 768px) {
+ body {
+    padding: 20px 10px;
+ }
+
+ header h1 {
+    font-size: 1.5rem;
+    text-shadow: 2px 2px 0px #0f3460;
+ }
+
+ header p {
+    font-size: 1rem;
+ }
+
+ .imagem-container {
+    height: 250px;
+ }
+
+ .img-gameplay {
+    height: 250px;
+ }
+
+ .redes-sociais {
+        flex-direction: column; 
+        align-items: center;
+        gap: 15px;
+    }
+}
