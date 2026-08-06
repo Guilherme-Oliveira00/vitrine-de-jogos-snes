@@ -2,7 +2,7 @@
 
 Bem-vindo ao meu projeto! Esta é uma vitrine interativa e responsiva criada para exibir meus jogos clássicos favoritos de SNES. 
 
-🔗 **[Clique aqui para ver o projeto funcionando](https://guilherme-oliveira00.github.io/vitrine-de-jogos-snes/)**
+🔗 **[Clique aqui para ver o projeto funcionando](https://guilherme-oliveira00.github.io/vitrine-de-jogos-snes/){:target="_blank"}**
 
 ## 🎯 Sobre o Projeto
 Este projeto foi desenvolvido com o objetivo de colocar em prática meus estudos de desenvolvimento Front-end. A ideia principal foi construir uma galeria visualmente nostálgica, focando fortemente na organização do layout e na adaptação para dispositivos móveis (Mobile First).
@@ -21,4 +21,4 @@ Durante o desenvolvimento, pude consolidar na prática:
 
 ---
 Feito com dedicação por Gui.
-Sinta-se à vontade para se conectar comigo no **[LinkedIn](https://www.linkedin.com/in/guilherme-oliveira93/)**!
+Sinta-se à vontade para se conectar comigo no **[LinkedIn](https://www.linkedin.com/in/guilherme-oliveira93/){:target="_blank"}**!
